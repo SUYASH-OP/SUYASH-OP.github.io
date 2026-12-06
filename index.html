@@ -1,1201 +1,605 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta http-equiv="X-UA-Compatible" content="IE=edge">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>vCard - Personal Portfolio</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <!--
-    - favicon 
-  -->
-  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+    <meta name="description" content="Suyash Wagh — Developer, AI enthusiast, researcher and aspiring founder.">
+    <meta name="theme-color" content="#08080c">
 
-  <!--
-    - custom css link
-  -->
-  <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Suyash Wagh — Developer & Builder</title>
 
-  <!--
-    - google font link
-  -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!--
-    - #MAIN
-  -->
+    <div class="noise"></div>
 
-  <main>
+    <!-- NAVIGATION -->
 
-    <!--
-      - #SIDEBAR
-    -->
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-symbol">S.</span>
+            <span>SUYASH WAGH</span>
+        </a>
 
-    <aside class="sidebar" data-sidebar>
+        <nav class="nav-links" id="navLinks">
+            <a href="#about">About</a>
+            <a href="#skills">Expertise</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
 
-      <div class="sidebar-info">
+        <a href="#contact" class="nav-cta">
+            Let's Connect <span>↗</span>
+        </a>
 
-        <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.png" alt="Richard hanrick" width="80">
-        </figure>
-
-        <div class="info-content">
-          <h1 class="name" title="Richard hanrick">Richard hanrick</h1>
-
-          <p class="title">Web developer</p>
-        </div>
-
-        <button class="info_more-btn" data-sidebar-btn>
-          <span>Show Contacts</span>
-
-          <ion-icon name="chevron-down"></ion-icon>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
         </button>
+    </header>
 
-      </div>
 
-      <div class="sidebar-info_more">
+    <main>
 
-        <div class="separator"></div>
+        <!-- HERO -->
 
-        <ul class="contacts-list">
+        <section class="hero section" id="home">
 
-          <li class="contact-item">
+            <div class="hero-content">
 
-            <div class="icon-box">
-              <ion-icon name="mail-outline"></ion-icon>
-            </div>
+                <div class="availability">
+                    <span class="status-dot"></span>
+                    EXPLORING. BUILDING. LEARNING.
+                </div>
 
-            <div class="contact-info">
-              <p class="contact-title">Email</p>
+                <p class="eyebrow">HELLO, WORLD. I'M</p>
 
-              <a href="mailto:richard@example.com" class="contact-link">richard@example.com</a>
-            </div>
+                <h1>
+                    Suyash<br>
+                    <span class="gradient-text">Wagh.</span>
+                </h1>
 
-          </li>
+                <h2 class="hero-subtitle">
+                    Developer <span>·</span> AI Enthusiast
+                    <span>·</span> Builder
+                </h2>
 
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="phone-portrait-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Phone</p>
-
-              <a href="tel:+12133522795" class="contact-link">+1 (213) 352-2795</a>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="calendar-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Birthday</p>
-
-              <time datetime="1982-06-23">June 23, 1982</time>
-            </div>
-
-          </li>
-
-          <li class="contact-item">
-
-            <div class="icon-box">
-              <ion-icon name="location-outline"></ion-icon>
-            </div>
-
-            <div class="contact-info">
-              <p class="contact-title">Location</p>
-
-              <address>Sacramento, California, USA</address>
-            </div>
-
-          </li>
-
-        </ul>
-
-        <div class="separator"></div>
-
-        <ul class="social-list">
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-facebook"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-twitter"></ion-icon>
-            </a>
-          </li>
-
-          <li class="social-item">
-            <a href="#" class="social-link">
-              <ion-icon name="logo-instagram"></ion-icon>
-            </a>
-          </li>
-
-        </ul>
-
-      </div>
-
-    </aside>
-
-
-
-
-
-    <!--
-      - #main-content
-    -->
-
-    <div class="main-content">
-
-      <!--
-        - #NAVBAR
-      -->
-
-      <nav class="navbar">
-
-        <ul class="navbar-list">
-
-          <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Blog</button>
-          </li>
-
-          <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Contact</button>
-          </li>
-
-        </ul>
-
-      </nav>
-
-
-
-
-
-      <!--
-        - #ABOUT
-      -->
-
-      <article class="about  active" data-page="about">
-
-        <header>
-          <h2 class="h2 article-title">About me</h2>
-        </header>
-
-        <section class="about-text">
-          <p>
-            I'm Creative Director and UI/UX Designer from Sydney, Australia, working in web development and print media.
-            I enjoy
-            turning complex problems into simple, beautiful and intuitive designs.
-          </p>
-
-          <p>
-            My job is to build your website so that it is functional and user-friendly but at the same time attractive.
-            Moreover, I
-            add personal touch to your product and make sure that is eye-catching and easy to use. My aim is to bring
-            across your
-            message and identity in the most creative way. I created web design for many famous brand companies.
-          </p>
-        </section>
-
-
-        <!--
-          - service
-        -->
-
-        <section class="service">
-
-          <h3 class="h3 service-title">What i'm doing</h3>
-
-          <ul class="service-list">
-
-            <li class="service-item">
-
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg
-                " alt="design icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web design</h4>
-
-                <p class="service-item-text">
-                  The most modern and high-quality design made at a professional level.
+                <p class="hero-description">
+                    I build software, explore artificial intelligence,
+                    experiment with engineering, and work towards
+                    turning ambitious ideas into reality.
                 </p>
-              </div>
 
-            </li>
+                <div class="hero-buttons">
+                    <a href="#projects" class="button button-primary">
+                        Explore My Work <span>↗</span>
+                    </a>
 
-            <li class="service-item">
+                    <a href="#about" class="button button-secondary">
+                        More About Me
+                    </a>
+                </div>
 
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="Web development icon" width="40">
-              </div>
+                <div class="social-links">
+                    <a href="https://github.com/YOUR_USERNAME"
+                       target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Web development</h4>
+                    <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+                       target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
 
-                <p class="service-item-text">
-                  High-quality development of sites at the professional level.
-                </p>
-              </div>
+                    <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+                </div>
 
-            </li>
+            </div>
 
-            <li class="service-item">
+            <div class="hero-visual">
 
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="mobile app icon" width="40">
-              </div>
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
 
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Mobile apps</h4>
+                <div class="hero-core">
+                    <span class="core-symbol">S</span>
+                    <span class="core-caption">BUILDING THE FUTURE</span>
+                </div>
 
-                <p class="service-item-text">
-                  Professional development of applications for iOS and Android.
-                </p>
-              </div>
+                <div class="floating-card card-top">
+                    <span class="card-icon">⌘</span>
+                    <div>
+                        <small>FOCUS</small>
+                        <strong>Technology</strong>
+                    </div>
+                </div>
 
-            </li>
+                <div class="floating-card card-bottom">
+                    <span class="card-icon">✳</span>
+                    <div>
+                        <small>MINDSET</small>
+                        <strong>Think. Build. Iterate.</strong>
+                    </div>
+                </div>
 
-            <li class="service-item">
+            </div>
 
-              <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
-              </div>
-
-              <div class="service-content-box">
-                <h4 class="h4 service-item-title">Photography</h4>
-
-                <p class="service-item-text">
-                  I make high-quality photos of any category at a professional level.
-                </p>
-              </div>
-
-            </li>
-
-          </ul>
+            <div class="scroll-indicator">
+                <span></span>
+                SCROLL TO EXPLORE
+            </div>
 
         </section>
 
 
-        <!--
-          - testimonials
-        -->
+        <!-- MARQUEE -->
 
-        <section class="testimonials">
-
-          <h3 class="h3 testimonials-title">Testimonials</h3>
-
-          <ul class="testimonials-list has-scrollbar">
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Daniel lewis</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-2.png" alt="Jessica miller" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Jessica miller</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-3.png" alt="Emily evans" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Emily evans</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-            <li class="testimonials-item">
-              <div class="content-card" data-testimonials-item>
-
-                <figure class="testimonials-avatar-box">
-                  <img src="./assets/images/avatar-4.png" alt="Henry william" width="60" data-testimonials-avatar>
-                </figure>
-
-                <h4 class="h4 testimonials-item-title" data-testimonials-title>Henry william</h4>
-
-                <div class="testimonials-text" data-testimonials-text>
-                  <p>
-                    Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                    lot of experience
-                    and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                    consectetur adipiscing
-                    elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                  </p>
-                </div>
-
-              </div>
-            </li>
-
-          </ul>
-
-        </section>
-
-
-        <!--
-          - testimonials modal
-        -->
-
-        <div class="modal-container" data-modal-container>
-
-          <div class="overlay" data-overlay></div>
-
-          <section class="testimonials-modal">
-
-            <button class="modal-close-btn" data-modal-close-btn>
-              <ion-icon name="close-outline"></ion-icon>
-            </button>
-
-            <div class="modal-img-wrapper">
-              <figure class="modal-avatar-box">
-                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
-              </figure>
-
-              <img src="./assets/images/icon-quote.svg" alt="quote icon">
+        <div class="marquee">
+            <div class="marquee-track">
+                <span>PYTHON</span> ✳
+                <span>ARTIFICIAL INTELLIGENCE</span> ✳
+                <span>ENGINEERING</span> ✳
+                <span>INNOVATION</span> ✳
+                <span>AUTOMATION</span> ✳
+                <span>PYTHON</span> ✳
+                <span>ARTIFICIAL INTELLIGENCE</span> ✳
+                <span>ENGINEERING</span> ✳
+                <span>INNOVATION</span> ✳
+                <span>AUTOMATION</span> ✳
             </div>
-
-            <div class="modal-content">
-
-              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
-
-              <time datetime="2021-06-14">14 June, 2021</time>
-
-              <div data-modal-text>
-                <p>
-                  Richard was hired to create a corporate identity. We were very pleased with the work done. She has a
-                  lot of experience
-                  and is very concerned about the needs of client. Lorem ipsum dolor sit amet, ullamcous cididt
-                  consectetur adipiscing
-                  elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
-                </p>
-              </div>
-
-            </div>
-
-          </section>
-
         </div>
 
 
-        <!--
-          - clients
-        -->
+        <!-- ABOUT -->
 
-        <section class="clients">
+        <section class="section about-section" id="about">
 
-          <h3 class="h3 clients-title">Clients</h3>
-
-          <ul class="clients-list has-scrollbar">
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-1-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-2-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-3-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-4-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-5-color.png" alt="client logo">
-              </a>
-            </li>
-
-            <li class="clients-item">
-              <a href="#">
-                <img src="./assets/images/logo-6-color.png" alt="client logo">
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #RESUME
-      -->
-
-      <article class="resume" data-page="resume">
-
-        <header>
-          <h2 class="h2 article-title">Resume</h2>
-        </header>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
+            <div class="section-label">
+                <span>01 / ABOUT ME</span>
+                <span class="label-line"></span>
             </div>
 
-            <h3 class="h3">Education</h3>
-          </div>
+            <div class="about-grid">
 
-          <ol class="timeline-list">
+                <div>
+                    <p class="eyebrow">A LITTLE INTRODUCTION</p>
 
-            <li class="timeline-item">
+                    <h2 class="section-heading">
+                        Curious mind.<br>
+                        <span class="muted-text">Ambitious ideas.</span>
+                    </h2>
+                </div>
 
-              <h4 class="h4 timeline-item-title">University school of the arts</h4>
+                <div class="about-content">
 
-              <span>2007 — 2008</span>
+                    <p>
+                        I'm Suyash, a developer and technology enthusiast
+                        fascinated by the intersection of software,
+                        artificial intelligence, and engineering.
+                    </p>
 
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
+                    <p>
+                        My journey started with Python and gradually
+                        expanded into AI agents, machine learning,
+                        automation, and computer-aided design.
+                    </p>
 
-            </li>
+                    <p>
+                        I enjoy understanding how things work, building
+                        practical solutions, and experimenting with
+                        ideas that could become something much bigger.
+                    </p>
 
-            <li class="timeline-item">
+                    <p class="about-highlight">
+                        My long-term ambition is to build technology
+                        that makes a meaningful difference.
+                    </p>
 
-              <h4 class="h4 timeline-item-title">New york academy of art</h4>
+                </div>
 
-              <span>2006 — 2007</span>
-
-              <p class="timeline-text">
-                Ratione voluptatem sequi nesciunt, facere quisquams facere menda ossimus, omnis voluptas assumenda est
-                omnis..
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">High school of art and design</h4>
-
-              <span>2002 — 2004</span>
-
-              <p class="timeline-text">
-                Duis aute irure dolor in reprehenderit in voluptate, quila voluptas mag odit aut fugit, sed consequuntur
-                magni dolores
-                eos.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="timeline">
-
-          <div class="title-wrapper">
-            <div class="icon-box">
-              <ion-icon name="book-outline"></ion-icon>
             </div>
 
-            <h3 class="h3">Experience</h3>
-          </div>
-
-          <ol class="timeline-list">
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Creative director</h4>
-
-              <span>2015 — Present</span>
-
-              <p class="timeline-text">
-                Nemo enim ipsam voluptatem blanditiis praesentium voluptum delenit atque corrupti, quos dolores et qvuas
-                molestias
-                exceptur.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Art director</h4>
-
-              <span>2013 — 2015</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li>
-
-            <li class="timeline-item">
-
-              <h4 class="h4 timeline-item-title">Web designer</h4>
-
-              <span>2010 — 2013</span>
-
-              <p class="timeline-text">
-                Nemo enims ipsam voluptatem, blanditiis praesentium voluptum delenit atque corrupti, quos dolores et
-                quas molestias
-                exceptur.
-              </p>
-
-            </li>
-
-          </ol>
-
-        </section>
-
-        <section class="skill">
-
-          <h3 class="h3 skills-title">My skills</h3>
-
-          <ul class="skills-list content-card">
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Web design</h5>
-                <data value="80">80%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 80%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Graphic design</h5>
-                <data value="70">70%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 70%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">Branding</h5>
-                <data value="90">90%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 90%;"></div>
-              </div>
-
-            </li>
-
-            <li class="skills-item">
-
-              <div class="title-wrapper">
-                <h5 class="h5">WordPress</h5>
-                <data value="50">50%</data>
-              </div>
-
-              <div class="skill-progress-bg">
-                <div class="skill-progress-fill" style="width: 50%;"></div>
-              </div>
-
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #PORTFOLIO
-      -->
-
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <ul class="filter-list">
-
-            <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web design</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Applications</button>
-            </li>
-
-            <li class="filter-item">
-              <button data-filter-btn>Web development</button>
-            </li>
-
-          </ul>
-
-          <div class="filter-select-box">
-
-            <button class="filter-select" data-select>
-
-              <div class="select-value" data-selecct-value>Select category</div>
-
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
-
-            </button>
-
-            <ul class="select-list">
-
-              <li class="select-item">
-                <button data-select-item>All</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web design</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Applications</button>
-              </li>
-
-              <li class="select-item">
-                <button data-select-item>Web development</button>
-              </li>
-
-            </ul>
-
-          </div>
-
-          <ul class="project-list">
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-1.jpg" alt="finance" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Finance</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-2.png" alt="orizon" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Orizon</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-3.jpg" alt="fundo" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Fundo</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-4.png" alt="brawlhalla" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Brawlhalla</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-5.png" alt="dsm." loading="lazy">
-                </figure>
-
-                <h3 class="project-title">DSM.</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web design">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-6.png" alt="metaspark" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">MetaSpark</h3>
-
-                <p class="project-category">Web design</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-7.png" alt="summary" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Summary</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="applications">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-8.jpg" alt="task manager" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Task Manager</h3>
-
-                <p class="project-category">Applications</p>
-
-              </a>
-            </li>
-
-            <li class="project-item  active" data-filter-item data-category="web development">
-              <a href="#">
-
-                <figure class="project-img">
-                  <div class="project-item-icon-box">
-                    <ion-icon name="eye-outline"></ion-icon>
-                  </div>
-
-                  <img src="./assets/images/project-9.png" alt="arrival" loading="lazy">
-                </figure>
-
-                <h3 class="project-title">Arrival</h3>
-
-                <p class="project-category">Web development</p>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #BLOG
-      -->
-
-      <article class="blog" data-page="blog">
-
-        <header>
-          <h2 class="h2 article-title">Blog</h2>
-        </header>
-
-        <section class="blog-posts">
-
-          <ul class="blog-posts-list">
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-1.jpg" alt="Design conferences in 2022" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design conferences in 2022</h3>
-
-                  <p class="blog-text">
-                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
-                  </p>
-
+            <div class="stats-grid">
+
+                <div class="stat">
+                    <h3>01<span>+</span></h3>
+                    <p>YEARS EXPLORING PYTHON</p>
                 </div>
 
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-2.jpg" alt="Best fonts every designer" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Best fonts every designer</h3>
-
-                  <p class="blog-text">
-                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
-                  </p>
-
+                <div class="stat">
+                    <h3>AI<span>/</span>ML</h3>
+                    <p>AREA OF EXPLORATION</p>
                 </div>
 
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #80</h3>
-
-                  <p class="blog-text">
-                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
-                  </p>
-
+                <div class="stat">
+                    <h3>∞</h3>
+                    <p>IDEAS TO EXPLORE</p>
                 </div>
 
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-4.jpg" alt="UI interactions of the week" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">UI interactions of the week</h3>
-
-                  <p class="blog-text">
-                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="The forgotten art of spacing" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">The forgotten art of spacing</h3>
-
-                  <p class="blog-text">
-                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#">
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Design</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2022-02-23">Fab 23, 2022</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Design digest #79</h3>
-
-                  <p class="blog-text">
-                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-          </ul>
-
-        </section>
-
-      </article>
-
-
-
-
-
-      <!--
-        - #CONTACT
-      -->
-
-      <article class="contact" data-page="contact">
-
-        <header>
-          <h2 class="h2 article-title">Contact</h2>
-        </header>
-
-        <section class="mapbox" data-mapbox>
-          <figure>
-            <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d199666.5651251294!2d-121.58334177520186!3d38.56165006739519!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x809ac672b28397f9%3A0x921f6aaa74197fdb!2sSacramento%2C%20CA%2C%20USA!5e0!3m2!1sen!2sbd!4v1647608789441!5m2!1sen!2sbd"
-              width="400" height="300" loading="lazy"></iframe>
-          </figure>
-        </section>
-
-        <section class="contact-form">
-
-          <h3 class="h3 form-title">Contact Form</h3>
-
-          <form action="#" class="form" data-form>
-
-            <div class="input-wrapper">
-              <input type="text" name="fullname" class="form-input" placeholder="Full name" required data-form-input>
-
-              <input type="email" name="email" class="form-input" placeholder="Email address" required data-form-input>
             </div>
 
-            <textarea name="message" class="form-input" placeholder="Your Message" required data-form-input></textarea>
+        </section>
 
-            <button class="form-btn" type="submit" disabled data-form-btn>
-              <ion-icon name="paper-plane"></ion-icon>
-              <span>Send Message</span>
-            </button>
 
-          </form>
+        <!-- EXPERTISE -->
+
+        <section class="section expertise-section" id="skills">
+
+            <div class="section-label">
+                <span>02 / EXPERTISE</span>
+                <span class="label-line"></span>
+            </div>
+
+            <h2 class="section-heading">
+                Things I <span class="gradient-text">work with.</span>
+            </h2>
+
+            <p class="section-description">
+                Technologies and disciplines I'm exploring and developing
+                my skills in.
+            </p>
+
+            <div class="skills-grid">
+
+                <article class="skill-card">
+                    <div class="skill-icon">Py</div>
+                    <h3>Python Development</h3>
+                    <p>
+                        Software development, scripting, APIs,
+                        automation and problem solving.
+                    </p>
+                    <span class="skill-number">01</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">AI</div>
+                    <h3>Artificial Intelligence</h3>
+                    <p>
+                        AI agents, LLMs, agent frameworks,
+                        machine learning and experimentation.
+                    </p>
+                    <span class="skill-number">02</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">⚙</div>
+                    <h3>Automation</h3>
+                    <p>
+                        Workflow automation, integrations,
+                        business processes and intelligent systems.
+                    </p>
+                    <span class="skill-number">03</span>
+                </article>
+
+                <article class="skill-card">
+                    <div class="skill-icon">⌘</div>
+                    <h3>CAD & Engineering</h3>
+                    <p>
+                        Computer-aided design, 3D modelling
+                        and engineering concepts.
+                    </p>
+                    <span class="skill-number">04</span>
+                </article>
+
+            </div>
+
+            <div class="tech-stack">
+                <p>TECHNOLOGIES I'M EXPLORING</p>
+                <div class="tech-tags">
+                    <span>Python</span>
+                    <span>Google ADK</span>
+                    <span>LangGraph</span>
+                    <span>LLMs</span>
+                    <span>Git</span>
+                    <span>GitHub</span>
+                    <span>Make.com</span>
+                    <span>Onshape</span>
+                    <span>Machine Learning</span>
+                </div>
+            </div>
 
         </section>
 
-      </article>
 
-    </div>
+        <!-- PROJECTS -->
 
-  </main>
+        <section class="section projects-section" id="projects">
+
+            <div class="section-label">
+                <span>03 / SELECTED WORK</span>
+                <span class="label-line"></span>
+            </div>
+
+            <div class="projects-header">
+                <h2 class="section-heading">
+                    Ideas into <span class="gradient-text">reality.</span>
+                </h2>
+
+                <p>
+                    A collection of experiments, projects,
+                    and things I'm working on.
+                </p>
+            </div>
 
 
+            <!-- ASTRA -->
+
+            <article class="project-card project-featured">
+
+                <div class="project-visual astra-visual">
+                    <div class="astra-orbit">
+                        <div class="asteroid"></div>
+                        <div class="astra-ring"></div>
+                    </div>
+
+                    <span class="visual-tag">SPACE TECHNOLOGY / 01</span>
+                    <span class="visual-title">ASTRA</span>
+                </div>
+
+                <div class="project-info">
+
+                    <div class="project-meta">
+                        <span>RESEARCH & DEVELOPMENT</span>
+                        <span>01 / 03</span>
+                    </div>
+
+                    <h3>ASTRA</h3>
+
+                    <p>
+                        An AI-driven planetary resource prospecting
+                        research project exploring asteroid
+                        characterization, orbital properties,
+                        physical observations, and uncertainty-aware
+                        analysis.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>NASA Data</span>
+                        <span>AI / ML</span>
+                        <span>Space Research</span>
+                    </div>
+
+                    <a href="https://github.com/YOUR_USERNAME/ASTRA"
+                       class="project-link"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </article>
 
 
+            <!-- JARVIS -->
+
+            <article class="project-card">
+
+                <div class="project-visual jarvis-visual">
+                    <div class="jarvis-circle">
+                        <div class="jarvis-core"></div>
+                    </div>
+
+                    <span class="visual-tag">INTELLIGENT SYSTEMS / 02</span>
+                    <span class="visual-title">J.A.R.V.I.S.</span>
+                </div>
+
+                <div class="project-info">
+
+                    <div class="project-meta">
+                        <span>PERSONAL AI ASSISTANT</span>
+                        <span>02 / 03</span>
+                    </div>
+
+                    <h3>J.A.R.V.I.S.</h3>
+
+                    <p>
+                        An ongoing effort to build a genuinely
+                        capable AI assistant with tools, memory,
+                        web search, automation, and intelligent
+                        workflows.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Python</span>
+                        <span>LangGraph</span>
+                        <span>LLMs</span>
+                        <span>RAG</span>
+                    </div>
+
+                    <a href="https://github.com/YOUR_USERNAME/JARVIS"
+                       class="project-link"
+                       target="_blank" rel="noopener noreferrer">
+                        Explore Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </article>
 
 
-  <!--
-    - custom js link
-  -->
-  <script src="./assets/js/script.js"></script>
+            <!-- AUTOMATION -->
 
-  <!--
-    - ionicon link
-  -->
-  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
-  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+            <article class="project-card">
+
+                <div class="project-visual automation-visual">
+                    <div class="flow-node node-one">INPUT</div>
+                    <div class="flow-line"></div>
+                    <div class="flow-node node-two">AI</div>
+                    <div class="flow-line"></div>
+                    <div class="flow-node node-three">OUTPUT</div>
+
+                    <span class="visual-tag">INTELLIGENT AUTOMATION / 03</span>
+                    <span class="visual-title">AUTOMATE.</span>
+                </div>
+
+                <div class="project-info">
+
+                    <div class="project-meta">
+                        <span>BUSINESS AUTOMATION</span>
+                        <span>03 / 03</span>
+                    </div>
+
+                    <h3>Intelligent Automation</h3>
+
+                    <p>
+                        Building AI-powered business workflows
+                        that connect lead capture, data processing,
+                        intelligent follow-ups, and human review.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>Make.com</span>
+                        <span>Google Sheets</span>
+                        <span>AI</span>
+                        <span>APIs</span>
+                    </div>
+
+                    <a href="#contact" class="project-link">
+                        Discuss a Project <span>↗</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- JOURNEY -->
+
+        <section class="section journey-section">
+
+            <div class="section-label">
+                <span>04 / THE JOURNEY</span>
+                <span class="label-line"></span>
+            </div>
+
+            <h2 class="section-heading">
+                Always <span class="gradient-text">evolving.</span>
+            </h2>
+
+            <div class="timeline">
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-date">FOUNDATIONS</div>
+                    <div>
+                        <h3>Started with Python</h3>
+                        <p>
+                            Exploring programming, problem solving,
+                            and building software.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div class="timeline-date">AI EXPLORATION</div>
+                    <div>
+                        <h3>Entering the world of AI</h3>
+                        <p>
+                            Learning about LLMs, AI agents,
+                            frameworks, and intelligent systems.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div>
+                        <h3>Building ASTRA & JARVIS</h3>
+                        <p>
+                            Turning ambitious technical ideas
+                            into real experiments and projects.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <span class="timeline-dot"></span>
+                    <div>
+                        <h3>The journey continues</h3>
+                        <p>
+                            Learning, experimenting, collaborating,
+                            and building towards bigger ambitions.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT -->
+
+        <section class="section contact-section" id="contact">
+
+            <div class="section-label">
+                <span>05 / GET IN TOUCH</span>
+                <span class="label-line"></span>
+            </div>
+
+            <p class="eyebrow">HAVE AN IDEA?</p>
+
+            <h2>
+                Let's build<br>
+                <span class="gradient-text">something great.</span>
+            </h2>
+
+            <p class="contact-description">
+                Interested in technology, AI, engineering,
+                collaboration, or just having an interesting
+                conversation? My inbox is open.
+            </p>
+
+            <a href="mailto:YOUR_EMAIL@example.com"
+               class="button button-primary contact-button">
+                Say Hello <span>↗</span>
+            </a>
+
+            <div class="contact-socials">
+                <a href="https://github.com/YOUR_USERNAME"
+                   target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+
+                <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+
+                <a href="mailto:YOUR_EMAIL@example.com">Email ↗</a>
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo">
+            <span class="logo-symbol">S.</span>
+            <span>SUYASH WAGH</span>
+        </a>
+
+        <p>Designed & built with curiosity.</p>
+
+        <p>© <span id="year"></span> Suyash Wagh.</p>
+
+        <a href="#home" class="back-top">BACK TO TOP ↑</a>
+
+    </footer>
+
+
+    <script src="script.js"></script>
 
 </body>
-
 </html>

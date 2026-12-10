@@ -1208,4 +1208,94 @@ button {
 }
 
 @media (prefers-reduced-motion: reduce) {
+
+
+
+/* =====================================
+   INTERACTIVE 3D PLANET
+   ===================================== */
+
+.planet-visual {
+    position: relative;
+    isolation: isolate;
+    overflow: visible;
+    cursor: grab;
+}
+
+.planet-visual:active {
+    cursor: grabbing;
+}
+
+#planet-canvas {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    display: block;
+    z-index: 1;
+    outline: none;
+}
+
+.planet-label {
+    position: absolute;
+    z-index: 3;
+    bottom: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    white-space: nowrap;
+    padding: 11px 15px;
+
+    background: rgba(13, 13, 23, .9);
+    border: 1px solid rgba(155,123,255,.25);
+    border-radius: 30px;
+
+    font-family: var(--mono);
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: #bdb6d9;
+    backdrop-filter: blur(15px);
+}
+
+.planet-visual .floating-card {
+    z-index: 4;
+    pointer-events: none;
+}
+
+.planet-visual .card-top {
+    right: -15px;
+    top: 35px;
+}
+
+.planet-visual .card-bottom {
+    left: -20px;
+    bottom: 45px;
+}
+
+@media (max-width: 760px) {
+
+    .planet-visual {
+        width: min(100%, 360px);
+        height: 340px;
+    }
+
+    .planet-visual .card-top {
+        right: -5px;
+    }
+
+    .planet-visual .card-bottom {
+        left: -5px;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .planet-visual {
+        cursor: default;
+    }
+}
    

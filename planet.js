@@ -369,10 +369,6 @@ planetGroup.add(orbitTwo);
 // 7. SATELLITE
 // ========================================
 
-const satelliteGroup = new THREE.Group();
-
-scene.add(satelliteGroup);
-
 const satelliteGeometry =
     new THREE.SphereGeometry(0.045, 16, 16);
 
@@ -386,7 +382,7 @@ const satellite = new THREE.Mesh(
     satelliteMaterial
 );
 
-satelliteGroup.add(satellite);
+scene.add(satellite);
 
 
 // Satellite orbit position
